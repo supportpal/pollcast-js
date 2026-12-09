@@ -1,3 +1,9 @@
+## [3.1.2](https://github.com/supportpal/pollcast-js/compare/v3.1.1...v3.1.2) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** bump socket.io-parser from 4.2.4 to 4.2.7 ([#683](https://github.com/supportpal/pollcast-js/issues/683)) ([1b1b634](https://github.com/supportpal/pollcast-js/commit/1b1b63472a9234a38b5afe752e954cbcecbd80f5))
+
 ## [3.1.1](https://github.com/supportpal/pollcast-js/compare/v3.1.0...v3.1.1) (2026-10-13)
 
 ### Bug Fixes
