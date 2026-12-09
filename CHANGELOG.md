@@ -1,3 +1,9 @@
+## [3.1.3](https://github.com/supportpal/pollcast-js/compare/v3.1.2...v3.1.3) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** bump ws from 8.22.0 to 8.23.1 ([#684](https://github.com/supportpal/pollcast-js/issues/684)) ([c789439](https://github.com/supportpal/pollcast-js/commit/c7894396c10bdd9842bcd485c262df450b7e8494))
+
 ## [3.1.2](https://github.com/supportpal/pollcast-js/compare/v3.1.1...v3.1.2) (2026-12-09)
 
 ### Bug Fixes
